@@ -1,8 +1,15 @@
-2026/07/01-10:48:14.437701 e444ee79f000 Recovering log #963
-2026/07/01-10:48:14.444304 e444ee79f000 Delete type=0 #963
-2026/07/01-10:48:14.444324 e444ee79f000 Delete type=3 #961
-2026/07/05-08:17:33.878788 e443cdfff000 Level-0 table #968: started
-2026/07/05-08:17:33.879922 e443cdfff000 Level-0 table #968: 0 bytes OK
-2026/07/05-08:17:33.882656 e443cdfff000 Delete type=0 #966
-2026/07/05-08:17:33.889628 e443cdfff000 Manual compaction at level-0 from '!folders!ALI8Q80uQ0Qwk7Jy' @ 72057594037927935 : 1 .. '!items!y6HcV4jiDOrLg40n' @ 0 : 0; will stop at (end)
-2026/07/05-08:17:33.889900 e443cdfff000 Manual compaction at level-1 from '!folders!ALI8Q80uQ0Qwk7Jy' @ 72057594037927935 : 1 .. '!items!y6HcV4jiDOrLg40n' @ 0 : 0; will stop at (end)
+2026/12/17-04:28:31.951245 f14a057aef40 Recovering log #1240
+2026/12/17-04:28:31.957004 f14a057aef40 Delete type=3 #1238
+2026/12/17-04:28:31.957029 f14a057aef40 Delete type=0 #1240
+2026/12/17-04:52:29.487295 f147e6ffef40 Level-0 table #1245: started
+2026/12/17-04:52:29.490247 f147e6ffef40 Level-0 table #1245: 47670 bytes OK
+2026/12/17-04:52:29.492221 f147e6ffef40 Delete type=0 #1243
+2026/12/17-04:52:29.492335 f147e6ffef40 Manual compaction at level-0 from '!folders!ALI8Q80uQ0Qwk7Jy' @ 72057594037927935 : 1 .. '!items!y6HcV4jiDOrLg40n' @ 0 : 0; will stop at (end)
+2026/12/17-04:52:29.492553 f147e6ffef40 Manual compaction at level-1 from '!folders!ALI8Q80uQ0Qwk7Jy' @ 72057594037927935 : 1 .. '!items!y6HcV4jiDOrLg40n' @ 0 : 0; will stop at '!items!qdAzdmw8HUnMGRqG' @ 2036 : 1
+2026/12/17-04:52:29.492559 f147e6ffef40 Compacting 1@1 + 1@2 files
+2026/12/17-04:52:29.500028 f147e6ffef40 Generated table #1246@1: 87 keys, 233206 bytes
+2026/12/17-04:52:29.500038 f147e6ffef40 Compacted 1@1 + 1@2 files => 233206 bytes
+2026/12/17-04:52:29.502684 f147e6ffef40 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/17-04:52:29.502770 f147e6ffef40 Delete type=2 #1221
+2026/12/17-04:52:29.502862 f147e6ffef40 Delete type=2 #1245
+2026/12/17-04:52:29.508644 f147e6ffef40 Manual compaction at level-1 from '!items!qdAzdmw8HUnMGRqG' @ 2036 : 1 .. '!items!y6HcV4jiDOrLg40n' @ 0 : 0; will stop at (end)

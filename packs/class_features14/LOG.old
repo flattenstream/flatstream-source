@@ -1,8 +1,8 @@
-2026/07/01-10:48:14.381916 e444eefaf000 Recovering log #4546
-2026/07/01-10:48:14.388887 e444eefaf000 Delete type=3 #4544
-2026/07/01-10:48:14.388913 e444eefaf000 Delete type=0 #4546
-2026/07/05-08:17:33.866186 e443cdfff000 Level-0 table #4551: started
-2026/07/05-08:17:33.866865 e443cdfff000 Level-0 table #4551: 0 bytes OK
-2026/07/05-08:17:33.870352 e443cdfff000 Delete type=0 #4549
-2026/07/05-08:17:33.873862 e443cdfff000 Manual compaction at level-0 from '!folders!1fHwpXKzumR8KFPs' @ 72057594037927935 : 1 .. '!items.effects!nSA3UBR7jN0RUTN5.oD6heazObwNf4QEL' @ 0 : 0; will stop at (end)
-2026/07/05-08:17:33.874134 e443cdfff000 Manual compaction at level-1 from '!folders!1fHwpXKzumR8KFPs' @ 72057594037927935 : 1 .. '!items.effects!nSA3UBR7jN0RUTN5.oD6heazObwNf4QEL' @ 0 : 0; will stop at (end)
+2026/12/17-04:28:31.900753 f14a057aef40 Recovering log #4821
+2026/12/17-04:28:31.906606 f14a057aef40 Delete type=3 #4819
+2026/12/17-04:28:31.906631 f14a057aef40 Delete type=0 #4821
+2026/12/17-04:52:29.474036 f147e6ffef40 Level-0 table #4826: started
+2026/12/17-04:52:29.474047 f147e6ffef40 Level-0 table #4826: 0 bytes OK
+2026/12/17-04:52:29.476830 f147e6ffef40 Delete type=0 #4824
+2026/12/17-04:52:29.479313 f147e6ffef40 Manual compaction at level-0 from '!folders!1fHwpXKzumR8KFPs' @ 72057594037927935 : 1 .. '!items.effects!nSA3UBR7jN0RUTN5.oD6heazObwNf4QEL' @ 0 : 0; will stop at (end)
+2026/12/17-04:52:29.481849 f147e6ffef40 Manual compaction at level-1 from '!folders!1fHwpXKzumR8KFPs' @ 72057594037927935 : 1 .. '!items.effects!nSA3UBR7jN0RUTN5.oD6heazObwNf4QEL' @ 0 : 0; will stop at (end)

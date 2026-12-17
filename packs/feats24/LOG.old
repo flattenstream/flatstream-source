@@ -1,8 +1,15 @@
-2026/07/01-10:48:14.495782 e444edf8f000 Recovering log #955
-2026/07/01-10:48:14.502344 e444edf8f000 Delete type=0 #955
-2026/07/01-10:48:14.502365 e444edf8f000 Delete type=3 #953
-2026/07/05-08:17:33.911164 e443cdfff000 Level-0 table #960: started
-2026/07/05-08:17:33.911796 e443cdfff000 Level-0 table #960: 0 bytes OK
-2026/07/05-08:17:33.914581 e443cdfff000 Delete type=0 #958
-2026/07/05-08:17:33.921416 e443cdfff000 Manual compaction at level-0 from '!folders!17TljjTp4yZMTefa' @ 72057594037927935 : 1 .. '!items.effects!z8UN8xumXD6Eu0kd.20mfoSAj9pW9yrQr' @ 0 : 0; will stop at (end)
-2026/07/05-08:17:33.921918 e443cdfff000 Manual compaction at level-1 from '!folders!17TljjTp4yZMTefa' @ 72057594037927935 : 1 .. '!items.effects!z8UN8xumXD6Eu0kd.20mfoSAj9pW9yrQr' @ 0 : 0; will stop at (end)
+2026/12/17-04:28:32.004385 f14a057aef40 Recovering log #1234
+2026/12/17-04:28:32.009966 f14a057aef40 Delete type=0 #1234
+2026/12/17-04:28:32.009985 f14a057aef40 Delete type=3 #1232
+2026/12/17-04:52:29.516276 f147e6ffef40 Level-0 table #1239: started
+2026/12/17-04:52:29.521387 f147e6ffef40 Level-0 table #1239: 140386 bytes OK
+2026/12/17-04:52:29.523459 f147e6ffef40 Delete type=0 #1237
+2026/12/17-04:52:29.523821 f147e6ffef40 Manual compaction at level-0 from '!folders!17TljjTp4yZMTefa' @ 72057594037927935 : 1 .. '!items.effects!z8UN8xumXD6Eu0kd.20mfoSAj9pW9yrQr' @ 0 : 0; will stop at (end)
+2026/12/17-04:52:29.529461 f147e6ffef40 Manual compaction at level-1 from '!folders!17TljjTp4yZMTefa' @ 72057594037927935 : 1 .. '!items.effects!z8UN8xumXD6Eu0kd.20mfoSAj9pW9yrQr' @ 0 : 0; will stop at '!items.effects!l3q3Smf9WqgWIb3m.h4yjwA5fSLuvKn74' @ 2805 : 1
+2026/12/17-04:52:29.529465 f147e6ffef40 Compacting 1@1 + 1@2 files
+2026/12/17-04:52:29.539938 f147e6ffef40 Generated table #1240@1: 266 keys, 394492 bytes
+2026/12/17-04:52:29.539949 f147e6ffef40 Compacted 1@1 + 1@2 files => 394492 bytes
+2026/12/17-04:52:29.542266 f147e6ffef40 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/17-04:52:29.542340 f147e6ffef40 Delete type=2 #1239
+2026/12/17-04:52:29.542446 f147e6ffef40 Delete type=2 #1215
+2026/12/17-04:52:29.546127 f147e6ffef40 Manual compaction at level-1 from '!items.effects!l3q3Smf9WqgWIb3m.h4yjwA5fSLuvKn74' @ 2805 : 1 .. '!items.effects!z8UN8xumXD6Eu0kd.20mfoSAj9pW9yrQr' @ 0 : 0; will stop at (end)
