@@ -1,8 +1,8 @@
-2026/07/01-10:48:14.520206 e444ee79f000 Recovering log #4480
-2026/07/01-10:48:14.527481 e444ee79f000 Delete type=3 #4478
-2026/07/01-10:48:14.527509 e444ee79f000 Delete type=0 #4480
-2026/07/05-08:17:33.918027 e443cdfff000 Level-0 table #4485: started
-2026/07/05-08:17:33.918681 e443cdfff000 Level-0 table #4485: 0 bytes OK
-2026/07/05-08:17:33.921372 e443cdfff000 Delete type=0 #4483
-2026/07/05-08:17:33.921728 e443cdfff000 Manual compaction at level-0 from '!journal!4ASsvlaFHyIgxOkQ' @ 72057594037927935 : 1 .. '!journal.pages!4ASsvlaFHyIgxOkQ.siRqzJLnAMrUGcKM' @ 0 : 0; will stop at (end)
-2026/07/05-08:17:33.921932 e443cdfff000 Manual compaction at level-1 from '!journal!4ASsvlaFHyIgxOkQ' @ 72057594037927935 : 1 .. '!journal.pages!4ASsvlaFHyIgxOkQ.siRqzJLnAMrUGcKM' @ 0 : 0; will stop at (end)
+2026/12/17-04:28:32.023182 f14a067cef40 Recovering log #4755
+2026/12/17-04:28:32.029214 f14a067cef40 Delete type=3 #4753
+2026/12/17-04:28:32.029239 f14a067cef40 Delete type=0 #4755
+2026/12/17-04:52:29.527078 f147e6ffef40 Level-0 table #4760: started
+2026/12/17-04:52:29.527092 f147e6ffef40 Level-0 table #4760: 0 bytes OK
+2026/12/17-04:52:29.529419 f147e6ffef40 Delete type=0 #4758
+2026/12/17-04:52:29.546112 f147e6ffef40 Manual compaction at level-0 from '!journal!4ASsvlaFHyIgxOkQ' @ 72057594037927935 : 1 .. '!journal.pages!4ASsvlaFHyIgxOkQ.siRqzJLnAMrUGcKM' @ 0 : 0; will stop at (end)
+2026/12/17-04:52:29.548851 f147e6ffef40 Manual compaction at level-1 from '!journal!4ASsvlaFHyIgxOkQ' @ 72057594037927935 : 1 .. '!journal.pages!4ASsvlaFHyIgxOkQ.siRqzJLnAMrUGcKM' @ 0 : 0; will stop at (end)

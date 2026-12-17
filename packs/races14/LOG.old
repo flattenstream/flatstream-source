@@ -1,7 +1,7 @@
-2026/07/01-10:48:14.447410 e444ef7bf000 Recovering log #4559
-2026/07/01-10:48:14.453730 e444ef7bf000 Delete type=0 #4559
-2026/07/01-10:48:14.453752 e444ef7bf000 Delete type=3 #4557
-2026/07/05-08:17:33.890795 e443cdfff000 Level-0 table #4564: started
-2026/07/05-08:17:33.891498 e443cdfff000 Level-0 table #4564: 0 bytes OK
-2026/07/05-08:17:33.895005 e443cdfff000 Delete type=0 #4562
-2026/07/05-08:17:33.905969 e443cdfff000 Manual compaction at level-0 from '!folders!0BMoasWpn44gU943' @ 72057594037927935 : 1 .. '!items!yrnvH2deX2xJCDeH' @ 0 : 0; will stop at (end)
+2026/12/17-04:28:31.960125 f14a05fbef40 Recovering log #4834
+2026/12/17-04:28:31.965882 f14a05fbef40 Delete type=0 #4834
+2026/12/17-04:28:31.965901 f14a05fbef40 Delete type=3 #4832
+2026/12/17-04:52:29.503027 f147e6ffef40 Level-0 table #4839: started
+2026/12/17-04:52:29.503043 f147e6ffef40 Level-0 table #4839: 0 bytes OK
+2026/12/17-04:52:29.506059 f147e6ffef40 Delete type=0 #4837
+2026/12/17-04:52:29.511245 f147e6ffef40 Manual compaction at level-0 from '!folders!0BMoasWpn44gU943' @ 72057594037927935 : 1 .. '!items!yrnvH2deX2xJCDeH' @ 0 : 0; will stop at (end)
